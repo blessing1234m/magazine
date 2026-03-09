@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "807909680713",
+    "project_id": "zine-65564",
+    "storage_bucket": "zine-65564.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:807909680713:android:123b38914079fd792cc198",
+        "android_client_info": {
+          "package_name": "com.example.todo_fire"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2yxg_Ntx9YWz_sQkdz1pnL3bsqg1G3Mk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
